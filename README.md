@@ -1,88 +1,99 @@
-👨‍💻 Hey, I'm Krishna!
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:00FF7F&height=200&section=header&text=KRISHNA&fontSize=55&fontColor=00FF7F&animation=fadeIn&fontAlignY=38&desc=Aspiring%20Software%20Developer&descAlignY=58&descSize=18" width="100%" /><p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00FF7F&center=true&vCenter=true&width=600&lines=Beginner+Developer;Learning+Java+%7C+Python+%7C+JavaScript;Building+Real+World+Projects;Turning+Ideas+Into+Code" />
-</p><p align="center">
-  <img src="https://img.shields.io/badge/Status-Learning%20%26%20Building-00FF7F?style=for-the-badge&labelColor=000000" />
-  <img src="https://img.shields.io/badge/Focus-Software%20Development-00FF7F?style=for-the-badge&labelColor=000000" />
-</p>---
+# Hi there, I'm YOUR_NAME 👋
 
-🚀 About Me
+**Developer & Student | Building practical apps & interactive web experiences**
 
-- 👋 Hi, I'm Krishna, an aspiring software developer.
-- 💻 Interested in App Development and Software Engineering.
-- 🌱 Currently learning Java, Python and JavaScript.
-- 📱 Exploring React Native for mobile app development.
-- 🔥 Working with Firebase for backend development.
-- 🛠️ Building real-world projects and improving my coding skills.
-- 🎯 My goal is to become a skilled developer and future entrepreneur.
+![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&color=0ea5e9&style=flat-square&label=Profile+Views)
+[![GitHub Followers](https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?style=flat-square&color=111827&labelColor=0ea5e9)](https://github.com/YOUR_GITHUB_USERNAME?tab=followers)
 
----
-
-⚡ Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,javascript,react,firebase&theme=dark" />
-</p><p align="center">
-  <img src="https://img.shields.io/badge/Java-000000?style=flat-square&logo=openjdk&logoColor=00FF7F" />
-  <img src="https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=00FF7F" />
-  <img src="https://img.shields.io/badge/JavaScript-000000?style=flat-square&logo=javascript&logoColor=00FF7F" />
-  <img src="https://img.shields.io/badge/React_Native-000000?style=flat-square&logo=react&logoColor=00FF7F" />
-  <img src="https://img.shields.io/badge/Firebase-000000?style=flat-square&logo=firebase&logoColor=00FF7F" />
-</p>---
-
-🏆 Featured Project
-
-📚 StudyShare
-
-A Student Resource Sharing Application
-
-StudyShare is a platform designed to help students share and access educational resources.
-
-Key Features:
-
-- 📂 Upload and share study materials.
-- 📥 Download educational resources.
-- 👥 Create and manage study groups.
-- 🔐 User authentication.
-- ☁️ Firebase backend integration.
-
-Technologies: React Native · Expo · Firebase
-
-🔗 "View My Repositories" (https://github.com/krishna30102009-bytes?tab=repositories)
-
----
-
-📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=krishna30102009-bytes&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=000000" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=krishna30102009-bytes&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=000000" height="165" />
-</p><p align="center">
-  <img src="https://streak-stats.demolab.com?user=krishna30102009-bytes&theme=chartreuse-dark&hide_border=true&background=000000" width="80%" />
-</p>---
-
-🎯 My Developer Goals
-
-- [ ] Master Java and Python fundamentals.
-- [ ] Improve JavaScript skills.
-- [ ] Learn professional React Native development.
-- [ ] Build scalable applications.
-- [ ] Understand backend and database architecture.
-- [ ] Contribute to open-source projects.
-
----
-
-🌐 Connect With Me
-
-<p align="center">
-  <a href="https://github.com/krishna30102009-bytes">
-    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00FF7F" />
-  </a>
-</p>---
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF7F,100:000000&height=100&section=footer" width="100%" />
-</p><h3 align="center">💚 Code. Learn. Build. Repeat.</h3><p align="center">
-  <i>"Every expert was once a beginner."</i>
+<p>
+  <a href="https://github.com/YOUR_GITHUB_USERNAME">GitHub</a> •
+  <a href="https://linkedin.com/in/YOUR_LINKEDIN">LinkedIn</a> •
+  <a href="mailto:YOUR_EMAIL@example.com">Email</a>
 </p>
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+- 💻 Learning and building with **HTML, CSS, JavaScript, Python, C, and C++**
+- 🚀 Focused on turning everyday problems into clean, usable software — from billing systems to study platforms and 3D web experiences
+- 🌱 Currently improving my skills in full-stack web development, problem solving, and modern UI/UX
+- 💬 Ask me about **frontend development, Python projects, or C/C++ fundamentals**
+- 📫 Reach me at **YOUR_EMAIL@example.com**
+
+---
+
+## 🛠️ Tech Stack
+
+### Languages
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111827)
+
+### Web & Frontend
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+### Tools & Workflow
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+---
+
+## 🚀 Featured Projects
+
+### 1. [Study Share App](https://github.com/YOUR_GITHUB_USERNAME/study-share-app)
+A collaborative platform for students to organize and share study notes, resources, and learning materials easily.
+- Built to simplify peer-to-peer knowledge sharing and exam preparation
+- Focuses on clean navigation, quick access to notes, and a student-friendly interface
+
+### 2. [Milk Vendor Billing System](https://github.com/YOUR_GITHUB_USERNAME/milk-vendor-billing-system)
+A practical billing and record-management system built to automate daily milk delivery tracking and customer invoicing.
+- Helps vendors manage customer entries, quantities, rates, and monthly totals accurately
+- Reduces manual paperwork and speeds up billing calculations
+
+### 3. [Orbital VII — 3D Animated Website](https://github.com/YOUR_GITHUB_USERNAME/orbital-vii)
+An interactive, 3D animated web experience designed with a futuristic space-inspired visual theme.
+- Showcases smooth animations, spatial depth, and modern frontend styling
+- Built to push visual storytelling and interactive design on the web
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" />
+
+<br />
+
+<img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" />
+
+</div>
+
+---
+
+## 📫 Connect With Me
+
+<p align="left">
+  <a href="https://linkedin.com/in/YOUR_LINKEDIN">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/YOUR_GITHUB_USERNAME">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="mailto:YOUR_EMAIL@example.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
+
+<div align="center">
+  <sub>⭐️ Always learning, building, and improving.</sub>
+</div>
