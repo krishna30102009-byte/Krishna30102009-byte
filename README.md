@@ -1,129 +1,130 @@
-<div align="center">
+<p align="center">
+  <!-- Smooth Animated Hacker Header -->
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:052e16,100:00ff88&height=210&section=header&text=Krishna.dev&fontSize=74&fontColor=00ff88&animation=fadeIn&fontAlignY=38&desc=%3E_%20developer%20%7C%20problem%20solver%20%7C%203d%20web%20builder&descAlignY=64&descSize=18&descColor=a7f3d0" alt="Krishna.dev animated header" />
+</p>
 
-<!-- Animated Wave Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f172a,100:0ea5e9&height=210&section=header&text=Krishna.dev&fontSize=72&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Developer%20%7C%20Problem%20Solver%20%7C%203D%20Web%20Builder&descAlignY=62&descSize=18&descColor=bae6fd" alt="Krishna.dev animated header" />
+<p align="center">
+  <!-- Smooth Terminal Typing Animation -->
+  <a href="https://github.com/YOUR_GITHUB_USERNAME">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=900&color=00FF88&center=true&vCenter=true&width=700&lines=%3E+whoami+%3A%3A+Krishna.dev;%3E+stack+%3A%3A+C+%7C+C%2B%2B+%7C+Python+%7C+JS+%7C+HTML+%7C+CSS;%3E+projects+%3A%3A+study-share+%7C+milk-billing+%7C+orbital-space;%3E+status+%3A%3A+building+something+cool..." alt="Typing Animation" />
+  </a>
+</p>
 
-<!-- Animated Typing Intro -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&width=680&lines=Hey%2C+I'm+Krishna.dev+%F0%9F%91%8B;Turning+ideas+into+real+software+%26+3D+web;C+%E2%80%A2+C%2B%2B+%E2%80%A2+Python+%E2%80%A2+JavaScript+%E2%80%A2+HTML+%E2%80%A2+CSS;Always+learning.+Always+shipping." alt="Typing SVG" />
-</a>
+<p align="center">
+  <!-- Replace YOUR_GITHUB_USERNAME below so the counters work -->
+  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=PROFILE%20VIEWS&color=00ff88&style=flat-square" alt="Profile Views" />
+  &nbsp;
+  <a href="https://github.com/YOUR_GITHUB_USERNAME?tab=followers">
+    <img src="https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?style=flat-square&label=FOLLOWERS&color=0d1117&labelColor=00ff88" alt="GitHub Followers" />
+  </a>
+  &nbsp;
+  <img src="https://img.shields.io/badge/MODE-DARK%20%2F%20CODER-00ff88?style=flat-square&labelColor=0d1117" alt="Coder Mode" />
+</p>
 
-<br />
-
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&color=0ea5e9&style=for-the-badge&label=PROFILE+VIEWS)
-[![GitHub Followers](https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?style=for-the-badge&color=0d1117&labelColor=0ea5e9)](https://github.com/YOUR_GITHUB_USERNAME?tab=followers)
-
-<br />
-
-<a href="https://linkedin.com/in/YOUR_LINKEDIN">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-</a>
-<a href="mailto:YOUR_EMAIL@example.com">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-</a>
-
-</div>
+<p align="center">
+  <a href="https://github.com/YOUR_GITHUB_USERNAME">
+    <img src="https://img.shields.io/badge/GITHUB-0d1117?style=for-the-badge&logo=github&logoColor=00ff88" alt="GitHub" />
+  </a>
+  <a href="https://linkedin.com/in/YOUR_LINKEDIN">
+    <img src="https://img.shields.io/badge/LINKEDIN-0d1117?style=for-the-badge&logo=linkedin&logoColor=00e5ff" alt="LinkedIn" />
+  </a>
+  <a href="mailto:YOUR_EMAIL@example.com">
+    <img src="https://img.shields.io/badge/EMAIL-0d1117?style=for-the-badge&logo=gmail&logoColor=00ff88" alt="Email" />
+  </a>
+</p>
 
 ---
 
-## ```whoami``` — About Krishna.dev
+## `> cat about.yml`
 
 ```yaml
-name: Krishna.dev
-role: Developer & Student
+developer: Krishna.dev
+alias: "@YOUR_GITHUB_USERNAME"
+role: Student & Developer
 languages: [C, C++, Python, JavaScript, HTML5, CSS3]
 focus:
   - Building practical real-world software
-  - Creating interactive & 3D animated web experiences
-  - Sharpening data structures & problem-solving skills
-currently: Exploring full-stack web dev & modern UI animation
+  - Crafting 3D animated & interactive web experiences
+  - Sharpening algorithms & clean code habits
+status: "Always learning. Always shipping."
 ```
 
 ---
 
-## ⚡ Tech Stack
+## `> ls ~/featured-repos`
 
-<div align="center">
+<p align="center">
+  <a href="https://github.com/YOUR_GITHUB_USERNAME/study-share-app">
+    <img src="https://img.shields.io/badge/%F0%9F%93%9A_STUDY--SHARE--APP-052e16?style=for-the-badge&logo=github&logoColor=00ff88&color=0d1117" alt="Study Share App" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/YOUR_GITHUB_USERNAME/milk-vendor-billing-system">
+    <img src="https://img.shields.io/badge/%F0%9F%A5%9B_MILK--VENDOR--BILLING--SYSTEM-052e16?style=for-the-badge&logo=github&logoColor=00e5ff&color=0d1117" alt="Milk Vendor Billing System" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/YOUR_GITHUB_USERNAME/orbital-space">
+    <img src="https://img.shields.io/badge/%F0%9F%AA%90_ORBITAL--SPACE-052e16?style=for-the-badge&logo=github&logoColor=00ff88&color=0d1117" alt="Orbital Space Website" />
+  </a>
+</p>
 
-### Languages
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111827)
+<p align="center">
+  <a href="https://github.com/YOUR_GITHUB_USERNAME/study-share-app">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_GITHUB_USERNAME&repo=study-share-app&bg_color=0d1117&title_color=00ff88&icon_color=00e5ff&text_color=c9d1d9&border_color=064e3b" alt="study-share-app repo card" />
+  </a>
+  <a href="https://github.com/YOUR_GITHUB_USERNAME/milk-vendor-billing-system">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_GITHUB_USERNAME&repo=milk-vendor-billing-system&bg_color=0d1117&title_color=00ff88&icon_color=00e5ff&text_color=c9d1d9&border_color=064e3b" alt="milk-vendor-billing-system repo card" />
+  </a>
+  <br />
+  <a href="https://github.com/YOUR_GITHUB_USERNAME/orbital-space">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_GITHUB_USERNAME&repo=orbital-space&bg_color=0d1117&title_color=00ff88&icon_color=00e5ff&text_color=c9d1d9&border_color=064e3b" alt="orbital-space repo card" />
+  </a>
+</p>
 
-### Web & Frontend
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
-</div>
-
----
-
-## 🚀 Featured Projects
-
-<details open>
-<summary><b>📚 Study Share App</b> — Collaborative student notes & resource platform</summary>
-<br />
-A platform designed for students to organize, discover, and share study notes and learning materials effortlessly.
-<ul>
-  <li>Simplifies peer-to-peer knowledge sharing and exam prep</li>
-  <li>Built with a clean, fast, student-friendly interface</li>
-  <li>🔗 <a href="https://github.com/YOUR_GITHUB_USERNAME/study-share-app">View Repository</a></li>
-</ul>
-</details>
-
-<details open>
-<summary><b>🥛 Milk Vendor Billing System</b> — Automated daily delivery & invoice management</summary>
-<br />
-A practical billing and record-management system built to automate daily milk delivery tracking and monthly customer billing.
-<ul>
-  <li>Manages customer entries, quantities, rates, and totals accurately</li>
-  <li>Cuts out manual paperwork and speeds up billing calculations</li>
-  <li>🔗 <a href="https://github.com/YOUR_GITHUB_USERNAME/milk-vendor-billing-system">View Repository</a></li>
-</ul>
-</details>
-
-<details open>
-<summary><b>🪐 Orbital VII — 3D Animated Website</b> — Interactive futuristic web experience</summary>
-<br />
-An immersive 3D animated website with a sleek, space-inspired visual theme and smooth interactive motion.
-<ul>
-  <li>Showcases spatial depth, smooth animations, and modern frontend design</li>
-  <li>Built to push visual storytelling on the web</li>
-  <li>🔗 <a href="https://github.com/YOUR_GITHUB_USERNAME/orbital-vii">View Repository</a></li>
-</ul>
-</details>
+| Project | Description | Link |
+| :--- | :--- | :---: |
+| **📚 study-share-app** | Collaborative platform for students to organize and share study notes & resources | [Open Repo →](https://github.com/krishna30102009-byte/study-share-app) |
+| **🥛 milk-vendor-billing-system** | Automated daily delivery tracking and monthly invoicing for milk vendors | [Open Repo →](https://github.com/krishna30102009-byte/milk-vendor-dashboard) |
+| **🪐 orbital-space** | Interactive 3D animated website with a futuristic space-inspired theme | [Open Repo →](https://github.com/krishna30102009-byte/universe-explorer) |
 
 ---
 
-## 📊 Live GitHub Stats & Activity
+## `> cat tech-stack.txt`
 
-<div align="center">
+<p align="center">
+  <img src="https://img.shields.io/badge/C-0d1117?style=for-the-badge&logo=c&logoColor=00ff88" alt="C" />
+  <img src="https://img.shields.io/badge/C%2B%2B-0d1117?style=for-the-badge&logo=c%2B%2B&logoColor=00e5ff" alt="C++" />
+  <img src="https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=00ff88" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=00e5ff" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-0d1117?style=for-the-badge&logo=html5&logoColor=00ff88" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-0d1117?style=for-the-badge&logo=css3&logoColor=00e5ff" alt="CSS3" />
+</p>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&include_all_commits=true" alt="GitHub Stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" />
-
-<br /><br />
-
-<img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" />
-
-<br /><br />
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night&bg_color=0d1117&color=38bdf8&line=0ea5e9&point=ffffff&area=true&hide_border=true" alt="Contribution Activity Graph" />
-
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=00ff88" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=00e5ff" alt="GitHub" />
+  <img src="https://img.shields.io/badge/VS%20Code-0d1117?style=for-the-badge&logo=visualstudiocode&logoColor=00ff88" alt="VS Code" />
+</p>
 
 ---
 
-<!-- Animated Wave Footer -->
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:0f172a,100:0d1117&height=120&section=footer&text=Thanks%20for%20visiting%20Krishna.dev%20%E2%9C%A8&fontSize=20&fontColor=bae6fd&fontAlignY=65" alt="Krishna.dev footer" />
-</div>
+## `> ./stats --live`
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&bg_color=0d1117&title_color=00ff88&icon_color=00e5ff&text_color=c9d1d9&border_color=064e3b&include_all_commits=true" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&bg_color=0d1117&title_color=00ff88&text_color=c9d1d9&border_color=064e3b" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&background=0d1117&border=064e3b&stroke=00ff88&ring=00ff88&fire=00e5ff&currStreakLabel=00ff88&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=6e7681" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=0d1117&color=00ff88&line=00ff88&point=00e5ff&area=true&area_color=052e16&hide_border=true" alt="Contribution Activity Graph" />
+</p>
+
+---
+
+<p align="center">
+  <!-- Smooth Animated Hacker Footer -->
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff88,50:052e16,100:020617&height=120&section=footer&text=%3E_%20thanks%20for%20visiting%20Krishna.dev&fontSize=20&fontColor=a7f3d0&animation=fadeIn&fontAlignY=66" alt="Krishna.dev footer" />
+</p>
