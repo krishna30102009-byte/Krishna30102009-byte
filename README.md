@@ -5,16 +5,16 @@
 
 <p align="center">
   <!-- Smooth Terminal Typing Animation -->
-  <a href="https://github.com/YOUR_GITHUB_USERNAME">
+  <a href="https://github.com/krishna30102009-byte">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=900&color=00FF88&center=true&vCenter=true&width=700&lines=%3E+whoami+%3A%3A+Krishna.dev;%3E+stack+%3A%3A+C+%7C+C%2B%2B+%7C+Python+%7C+JS+%7C+HTML+%7C+CSS;%3E+projects+%3A%3A+study-share+%7C+milk-billing+%7C+orbital-space;%3E+status+%3A%3A+building+something+cool..." alt="Typing Animation" />
   </a>
 </p>
 
 <p align="center">
   <!-- Replace YOUR_GITHUB_USERNAME below so the counters work -->
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=PROFILE%20VIEWS&color=00ff88&style=flat-square" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=krishna30102009-byte&label=PROFILE%20VIEWS&color=00ff88&style=flat-square" alt="Profile Views" />
   &nbsp;
-  <a href="https://github.com/YOUR_GITHUB_USERNAME?tab=followers">
+  <a href="https://github.com/krishna30102009-byte?tab=followers">
     <img src="https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?style=flat-square&label=FOLLOWERS&color=0d1117&labelColor=00ff88" alt="GitHub Followers" />
   </a>
   &nbsp;
@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/YOUR_GITHUB_USERNAME">
+  <a href="https://github.com/krishna30102009-byte">
     <img src="https://img.shields.io/badge/GITHUB-0d1117?style=for-the-badge&logo=github&logoColor=00ff88" alt="GitHub" />
   </a>
   <a href="https://linkedin.com/in/YOUR_LINKEDIN">
@@ -39,7 +39,7 @@
 
 ```yaml
 developer: Krishna.dev
-alias: "@YOUR_GITHUB_USERNAME"
+alias: "krishna30102009-byte"
 role: Student & Developer
 languages: [C, C++, Python, JavaScript, HTML5, CSS3]
 focus:
@@ -54,28 +54,28 @@ status: "Always learning. Always shipping."
 ## `> ls ~/featured-repos`
 
 <p align="center">
-  <a href="https://github.com/YOUR_GITHUB_USERNAME/study-share-app">
+  <a href="https://github.com/krishna30102009-byte/study-share-app">
     <img src="https://img.shields.io/badge/%F0%9F%93%9A_STUDY--SHARE--APP-052e16?style=for-the-badge&logo=github&logoColor=00ff88&color=0d1117" alt="Study Share App" />
   </a>
   &nbsp;
-  <a href="https://github.com/YOUR_GITHUB_USERNAME/milk-vendor-billing-system">
+  <a href="https://github.com/krishna30102009-byte/milk-vendor-dashboard">
     <img src="https://img.shields.io/badge/%F0%9F%A5%9B_MILK--VENDOR--BILLING--SYSTEM-052e16?style=for-the-badge&logo=github&logoColor=00e5ff&color=0d1117" alt="Milk Vendor Billing System" />
   </a>
   &nbsp;
-  <a href="https://github.com/YOUR_GITHUB_USERNAME/orbital-space">
+  <a href="https://github.com/krishna30102009-byte/universe-explorer">
     <img src="https://img.shields.io/badge/%F0%9F%AA%90_ORBITAL--SPACE-052e16?style=for-the-badge&logo=github&logoColor=00ff88&color=0d1117" alt="Orbital Space Website" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/YOUR_GITHUB_USERNAME/study-share-app">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_GITHUB_USERNAME&repo=study-share-app&bg_color=0d1117&title_color=00ff88&icon_color=00e5ff&text_color=c9d1d9&border_color=064e3b" alt="study-share-app repo card" />
+  <a href="https://github.com/krishna30102009-byte/study-share-app">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=krishna30102009-byte&repo=study-share-app&bg_color=0d1117&title_color=00ff88&icon_color=00e5ff&text_color=c9d1d9&border_color=064e3b" alt="study-share-app repo card" />
   </a>
-  <a href="https://github.com/YOUR_GITHUB_USERNAME/milk-vendor-billing-system">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_GITHUB_USERNAME&repo=milk-vendor-billing-system&bg_color=0d1117&title_color=00ff88&icon_color=00e5ff&text_color=c9d1d9&border_color=064e3b" alt="milk-vendor-billing-system repo card" />
+  <a href="https://github.com/krishna30102009-byte/milk-vendor-dashboard">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=krishna30102009-byte&repo=milk-vendor-billing-system&bg_color=0d1117&title_color=00ff88&icon_color=00e5ff&text_color=c9d1d9&border_color=064e3b" alt="milk-vendor-billing-system repo card" />
   </a>
   <br />
-  <a href="https://github.com/YOUR_GITHUB_USERNAME/orbital-space">
+  <a href="https://github.com/krishna30102009-byte/universe-explorer">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_GITHUB_USERNAME&repo=orbital-space&bg_color=0d1117&title_color=00ff88&icon_color=00e5ff&text_color=c9d1d9&border_color=064e3b" alt="orbital-space repo card" />
   </a>
 </p>
@@ -110,8 +110,8 @@ status: "Always learning. Always shipping."
 ## `> ./stats --live`
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&bg_color=0d1117&title_color=00ff88&icon_color=00e5ff&text_color=c9d1d9&border_color=064e3b&include_all_commits=true" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&bg_color=0d1117&title_color=00ff88&text_color=c9d1d9&border_color=064e3b" alt="Top Languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=krishna30102009-byteE&show_icons=true&bg_color=0d1117&title_color=00ff88&icon_color=00e5ff&text_color=c9d1d9&border_color=064e3b&include_all_commits=true" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=krishna30102009-byte&layout=compact&bg_color=0d1117&title_color=00ff88&text_color=c9d1d9&border_color=064e3b" alt="Top Languages" />
 </p>
 
 <p align="center">
@@ -119,7 +119,7 @@ status: "Always learning. Always shipping."
 </p>
 
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=0d1117&color=00ff88&line=00ff88&point=00e5ff&area=true&area_color=052e16&hide_border=true" alt="Contribution Activity Graph" />
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=krishna30102009-byte&bg_color=0d1117&color=00ff88&line=00ff88&point=00e5ff&area=true&area_color=052e16&hide_border=true" alt="Contribution Activity Graph" />
 </p>
 
 ---
