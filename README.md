@@ -55,15 +55,15 @@ status: "Always learning. Always shipping."
 
 <p align="center">
   <a href="https://github.com/krishna30102009-byte/study-share-app">
-    <img src="https://img.shields.io/badge/%F0%9F%93%9A_STUDY--SHARE--APP-052e16?style=for-the-badge&logo=github&logoColor=00ff88&color=0d1117" alt="Study Share App" />
+    <img src="https://www.studyshare.app/studysharelogo.png" alt="study-share-app" />
   </a>
   &nbsp;
   <a href="https://github.com/krishna30102009-byte/milk-vendor-dashboard">
-    <img src="https://img.shields.io/badge/%F0%9F%A5%9B_MILK--VENDOR--BILLING--SYSTEM-052e16?style=for-the-badge&logo=github&logoColor=00e5ff&color=0d1117" alt="Milk Vendor Billing System" />
+    <img src="https://tse2.mm.bing.net/th/id/OIP.v0HwsqujkLjG9lKsyL4dYQHaD4?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="milk-vedor-dashboard" />
   </a>
   &nbsp;
   <a href="https://github.com/krishna30102009-byte/universe-explorer">
-    <img src="https://img.shields.io/badge/%F0%9F%AA%90_ORBITAL--SPACE-052e16?style=for-the-badge&logo=github&logoColor=00ff88&color=0d1117" alt="Orbital Space Website" />
+    <img src="https://tse2.mm.bing.net/th/id/OIP.10tEUGS8HTPkWkcvMtrFlwHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Universe explorer Website" />
   </a>
 </p>
 
