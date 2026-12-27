@@ -15,7 +15,7 @@
   <img src="https://komarev.com/ghpvc/?username=krishna30102009-byte&label=PROFILE%20VIEWS&color=00ff88&style=flat-square" alt="Profile Views" />
   &nbsp;
   <a href="https://github.com/krishna30102009-byte?tab=followers">
-    <img src="https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?style=flat-square&label=FOLLOWERS&color=0d1117&labelColor=00ff88" alt="GitHub Followers" />
+    <img src="https://img.shields.io/github/followers/krishna30102009-byte?style=flat-square&label=FOLLOWERS&color=0d1117&labelColor=00ff88" alt="GitHub Followers" />
   </a>
   &nbsp;
   <img src="https://img.shields.io/badge/MODE-DARK%20%2F%20CODER-00ff88?style=flat-square&labelColor=0d1117" alt="Coder Mode" />
@@ -28,7 +28,7 @@
   <a href="https://linkedin.com/in/YOUR_LINKEDIN">
     <img src="https://img.shields.io/badge/LINKEDIN-0d1117?style=for-the-badge&logo=linkedin&logoColor=00e5ff" alt="LinkedIn" />
   </a>
-  <a href="mailto:YOUR_EMAIL@example.com">
+  <a href="mailto:krishna30102009@gmail.com">
     <img src="https://img.shields.io/badge/EMAIL-0d1117?style=for-the-badge&logo=gmail&logoColor=00ff88" alt="Email" />
   </a>
 </p>
@@ -55,7 +55,7 @@ status: "Always learning. Always shipping."
 
 <p align="center">
   <a href="https://github.com/krishna30102009-byte/study-share-app">
-    <img src="https://www.studyshare.app/studysharelogo.png" alt="study-share-app" />
+    <img src="https://i.pinimg.com/736x/c6/6e/9a/c66e9a9dd7cca0b3aebb01ad1bc5e944.jpg" alt="study-share-app" />
   </a>
   &nbsp;
   <a href="https://github.com/krishna30102009-byte/milk-vendor-dashboard">
