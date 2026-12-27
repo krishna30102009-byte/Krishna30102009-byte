@@ -11,7 +11,6 @@
 </p>
 
 <p align="center">
-  <!-- Replace YOUR_GITHUB_USERNAME below so the counters work -->
   <img src="https://komarev.com/ghpvc/?username=krishna30102009-byte&label=PROFILE%20VIEWS&color=00ff88&style=flat-square" alt="Profile Views" />
   &nbsp;
   <a href="https://github.com/krishna30102009-byte?tab=followers">
@@ -53,38 +52,62 @@ status: "Always learning. Always shipping."
 
 ## `> ls ~/featured-repos`
 
-<p align="center">
-  <a href="https://github.com/krishna30102009-byte/study-share-app">
-    <img src="https://i.pinimg.com/736x/c6/6e/9a/c66e9a9dd7cca0b3aebb01ad1bc5e944.jpg" alt="study-share-app" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/krishna30102009-byte/milk-vendor-dashboard">
-    <img src="https://tse2.mm.bing.net/th/id/OIP.v0HwsqujkLjG9lKsyL4dYQHaD4?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="milk-vedor-dashboard" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/krishna30102009-byte/universe-explorer">
-    <img src="https://tse2.mm.bing.net/th/id/OIP.10tEUGS8HTPkWkcvMtrFlwHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Universe explorer Website" />
-  </a>
-</p>
+<table align="center" width="100%">
+  <tr>
+    <td align="center" width="33%" valign="top">
+      <a href="https://github.com/krishna30102009-byte/study-share-app">
+        <img src="https://i.pinimg.com/736x/c6/6e/9a/c66e9a9dd7cca0b3aebb01ad1bc5e944.jpg" alt="study-share-app" width="240" height="150" />
+      </a>
+      <br />
+      <b>📚 study-share-app</b>
+      <br />
+      <sub>Collaborative platform for students to organize and share study notes &amp; resources</sub>
+      <br /><br />
+      <a href="https://github.com/krishna30102009-byte/study-share-app">
+        <img src="https://img.shields.io/badge/OPEN%20REPO-0d1117?style=flat-square&logo=github&logoColor=00ff88" alt="Open study-share-app" />
+      </a>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <a href="https://github.com/krishna30102009-byte/milk-vendor-dashboard">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.v0HwsqujkLjG9lKsyL4dYQHaD4?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="milk-vendor-dashboard" width="240" height="150" />
+      </a>
+      <br />
+      <b>🥛 milk-vendor-dashboard</b>
+      <br />
+      <sub>Automated daily delivery tracking and monthly invoicing for milk vendors</sub>
+      <br /><br />
+      <a href="https://github.com/krishna30102009-byte/milk-vendor-dashboard">
+        <img src="https://img.shields.io/badge/OPEN%20REPO-0d1117?style=flat-square&logo=github&logoColor=00ff88" alt="Open milk-vendor-dashboard" />
+      </a>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <a href="https://github.com/krishna30102009-byte/universe-explorer">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.10tEUGS8HTPkWkcvMtrFlwHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="universe-explorer" width="240" height="150" />
+      </a>
+      <br />
+      <b>🪐 universe-explorer</b>
+      <br />
+      <sub>Interactive 3D animated website with a futuristic space-inspired theme</sub>
+      <br /><br />
+      <a href="https://github.com/krishna30102009-byte/universe-explorer">
+        <img src="https://img.shields.io/badge/OPEN%20REPO-0d1117?style=flat-square&logo=github&logoColor=00ff88" alt="Open universe-explorer" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   <a href="https://github.com/krishna30102009-byte/study-share-app">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=krishna30102009-byte&repo=study-share-app&bg_color=0d1117&title_color=00ff88&icon_color=00e5ff&text_color=c9d1d9&border_color=064e3b" alt="study-share-app repo card" />
   </a>
   <a href="https://github.com/krishna30102009-byte/milk-vendor-dashboard">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=krishna30102009-byte&repo=milk-vendor-billing-system&bg_color=0d1117&title_color=00ff88&icon_color=00e5ff&text_color=c9d1d9&border_color=064e3b" alt="milk-vendor-billing-system repo card" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=krishna30102009-byte&repo=milk-vendor-dashboard&bg_color=0d1117&title_color=00ff88&icon_color=00e5ff&text_color=c9d1d9&border_color=064e3b" alt="milk-vendor-dashboard repo card" />
   </a>
   <br />
   <a href="https://github.com/krishna30102009-byte/universe-explorer">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_GITHUB_USERNAME&repo=orbital-space&bg_color=0d1117&title_color=00ff88&icon_color=00e5ff&text_color=c9d1d9&border_color=064e3b" alt="orbital-space repo card" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=krishna30102009-byte&repo=universe-explorer&bg_color=0d1117&title_color=00ff88&icon_color=00e5ff&text_color=c9d1d9&border_color=064e3b" alt="universe-explorer repo card" />
   </a>
 </p>
-
-| Project | Description | Link |
-| :--- | :--- | :---: |
-| **📚 study-share-app** | Collaborative platform for students to organize and share study notes & resources | [Open Repo →](https://github.com/krishna30102009-byte/study-share-app) |
-| **🥛 milk-vendor-billing-system** | Automated daily delivery tracking and monthly invoicing for milk vendors | [Open Repo →](https://github.com/krishna30102009-byte/milk-vendor-dashboard) |
-| **🪐 orbital-space** | Interactive 3D animated website with a futuristic space-inspired theme | [Open Repo →](https://github.com/krishna30102009-byte/universe-explorer) |
 
 ---
 
@@ -110,12 +133,12 @@ status: "Always learning. Always shipping."
 ## `> ./stats --live`
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=krishna30102009-byteE&show_icons=true&bg_color=0d1117&title_color=00ff88&icon_color=00e5ff&text_color=c9d1d9&border_color=064e3b&include_all_commits=true" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=krishna30102009-byte&show_icons=true&bg_color=0d1117&title_color=00ff88&icon_color=00e5ff&text_color=c9d1d9&border_color=064e3b&include_all_commits=true" alt="GitHub Stats" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=krishna30102009-byte&layout=compact&bg_color=0d1117&title_color=00ff88&text_color=c9d1d9&border_color=064e3b" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&background=0d1117&border=064e3b&stroke=00ff88&ring=00ff88&fire=00e5ff&currStreakLabel=00ff88&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=6e7681" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=krishna30102009-byte&background=0d1117&border=064e3b&stroke=00ff88&ring=00ff88&fire=00e5ff&currStreakLabel=00ff88&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=6e7681" alt="GitHub Streak" />
 </p>
 
 <p align="center">
